@@ -1,0 +1,10 @@
+algoritma,varyant,pr_auc_fark,pr_auc_sinir,pr_auc_yorum,duyarlilik_fark,duyarlilik_sinir,duyarlilik_yorum
+Lojistik regresyon,+ SMOTE,-0.007,0.049,fark standart sapma içinde,0.062,0.124,fark standart sapma içinde
+Lojistik regresyon,+ Sınıf ağırlığı,-0.003,0.049,fark standart sapma içinde,0.073,0.117,fark standart sapma içinde
+k-en yakın komşu,+ SMOTE,-0.021,0.032,fark standart sapma içinde,0.854,0.058,fark standart sapmadan büyük
+SVM (RBF),+ SMOTE,-0.021,0.043,fark standart sapma içinde,0.027,0.029,fark standart sapma içinde
+SVM (RBF),+ Sınıf ağırlığı,-0.005,0.044,fark standart sapma içinde,0.065,0.045,fark standart sapmadan büyük
+Random Forest,+ SMOTE,-0.001,0.056,fark standart sapma içinde,0.023,0.035,fark standart sapma içinde
+Random Forest,+ Sınıf ağırlığı,-0.014,0.056,fark standart sapma içinde,0.0,0.0,fark standart sapma içinde
+LightGBM,+ SMOTE,-0.035,0.05,fark standart sapma içinde,0.031,0.038,fark standart sapma içinde
+LightGBM,+ Sınıf ağırlığı,-0.02,0.05,fark standart sapma içinde,0.014,0.029,fark standart sapma içinde
